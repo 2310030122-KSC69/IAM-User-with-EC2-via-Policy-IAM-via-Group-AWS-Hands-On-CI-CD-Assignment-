@@ -36,8 +36,4 @@ Gain hands-on experience in managing permissions and access control in AWS using
 - Navigate to **EC2 Dashboard**
 - Confirm that instances can be viewed or launched
 
----
-
-## 🧩 Architecture Diagram
-
 
